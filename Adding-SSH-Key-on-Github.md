@@ -8,12 +8,12 @@
 
    Keep pressing enter, **without typing anything else**
 
-4. Open another terminal-window on linux/windows machine, and open the following file 
+4. Open another terminal-window on linux/windows machine, and open the following file (using nano/explorer/whatever-you-wish)
 
    **.ssh/id_rsa.pub** (linux)      
    **.ssh\id_rsa.pub** (windows)
 
-5. Copy the entire content.
+5. Copy the entire content of the file.
 
 6. Login into your github-account, and go to **Settings** => **SSH and GPG keys** => **New SSH Key**, and add the copied content (of step 5.) there.
 
