@@ -8,7 +8,7 @@
 
    Keep pressing enter, **without typing anything else**
 
-4. Open another terminal-window on linux/windows machine, and open the following file (using nano/explorer/whatever-you-wish)
+4. Open another terminal-window on linux/windows machine, and open the following file (using vim/nano/explorer/whatever-you-wish)
 
    **.ssh/id_rsa.pub** (linux)      
    **.ssh\id_rsa.pub** (windows)
