@@ -2,7 +2,9 @@
 
 2. If on windows, install git-for-windows (if not already installed), as per the instructions listed [here](https://github.com/ioEYE/ioeye-docs/wiki/Installing-Git-For-Windows-on-Windows).    
 
-3. Fire a terminal-window on linux/windows machine, and enter the following command
+3. Fire a terminal-window on linux/windows machine and check if **.ssh/id_rsa.pub** (on linux) or **.ssh\id_rsa.pub** (on windows) file exists. If it exists, proceed directly to step 2.    
+  
+   If the file does not exist, enter the following command
 
    **ssh-keygen -t rsa**
 
