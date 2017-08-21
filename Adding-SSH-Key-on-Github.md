@@ -1,6 +1,6 @@
 1. Create an account on https://github.com/ (if not already).    
 
-2. If on windows, install git-for-windows, as per the instructions listed [here](https://github.com/ioEYE/ioeye-maestro-e220/wiki/Installing-Git-For-Windows-on-Windows).    
+2. If on windows, install git-for-windows, as per the instructions listed [here](https://github.com/ioEYE/ioeye-docs/wiki/Installing-Git-For-Windows-on-Windows).    
 
 3. Fire a terminal-window on linux/windows machine, and enter the following command
 
